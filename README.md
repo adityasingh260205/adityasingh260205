@@ -1,10 +1,40 @@
 # 💫 About Me:
-Full-stack development projects like TradeNEST (Stock Trading Platform) and machine learning-based predictive modeling projects.  
-Machine Learning applications, AI-driven systems, full-stack MERN projects, and competitive programming initiatives.  
-Advanced system design, scalable backend architecture, and real-world AI deployment on cloud platforms (AWS).  
-Advanced Data Structures & Algorithms, Machine Learning optimization techniques, and cloud deployment with AWS.  
-Building REST APIs with Node.js, designing MongoDB schemas, NLP-based text classification, competitive programming strategies, and optimizing backend performance.  
-I enjoy breaking down complex problems into structured solutions and turning ideas into scalable tech projects.
+
+Hi, I'm **Aditya Singh** 👋  
+🎓 B.Tech in **Computer Science & Engineering (AI)**  
+🏫 KIET University  
+
+I am passionate about building scalable backend systems and intelligent AI-driven applications that solve real-world problems.  
+Currently focused on strengthening my expertise in **Data Structures & Algorithms**, **Full-Stack MERN Development**, and **Machine Learning system design**.
+
+🚀 **Currently Working On:**
+- Full-stack MERN projects with secure authentication & REST APIs  
+- Backend architecture optimization using Node.js & MongoDB  
+- Competitive Programming & advanced DSA practice  
+
+💡 **Areas of Interest:**
+- Advanced System Design & Scalable Backend Architecture  
+- Backend Engineering & Cloud Deployment (AWS)  
+- Cloud Computing & DevOps (Docker + AWS)  
+- Performance Optimization & Clean Code Principles  
+
+I enjoy breaking complex problems into structured solutions and transforming ideas into scalable, production-ready tech products.
+
+---
+
+# 🚀 Featured Projects:
+
+### 🔹 TradeNEST – Stock Trading Platform
+- Full-stack MERN application simulating real-world stock trading  
+- Secure authentication using JWT  
+- Real-time portfolio tracking & transaction history  
+- Designed scalable MongoDB schemas & REST APIs  
+
+### 🔹 REST API Backend Architecture
+- Developed scalable backend using Node.js & Express  
+- Implemented JWT authentication & middleware protection  
+- Designed modular folder structure & clean architecture  
+- Optimized database queries for performance  
 
 ---
 
